@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dragon Ball Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Dragon Ball</h1>
+
+    <div id="vistaLista">
+      <button onclick="mostrarPantalla('crear')">Crear personaje</button>
+
+      <div id="lista"></div>
+    </div>
+
+    <div id="vistaCrear">
+      <h2>Crear personaje</h2>
+
+      <input type="text" id="inputImg" placeholder="URL de imagen" />
+      <input type="text" id="inputTitulo" placeholder="Nombre" />
+      <input type="text" id="inputDesc" placeholder="Raza o descripción" />
+
+      <button onclick="crearPersonaje()">Guardar</button>
+      <button onclick="mostrarPantalla('lista')">Volver</button>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
