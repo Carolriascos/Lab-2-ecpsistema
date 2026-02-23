@@ -7,28 +7,34 @@
       "desc": "sa"
     },
     {
-      "id": "29be",
-      "nombre": "wqw",
-      "imagen": "wq",
-      "desc": "wqw"
-    },
-    {
-      "id": "af3f",
-      "nombre": "sas",
-      "imagen": "sas",
-      "desc": "sas"
-    },
-    {
-      "id": "3a02",
-      "nombre": "HOLAA",
-      "imagen": "HOLAAA",
-      "desc": "HOLLAAA"
-    },
-    {
       "id": "2688",
       "nombre": "HELLOOO",
       "imagen": "https://www.google.com/search?sa=X&sca_esv=f38932f2222aa1fa&udm=2&fbs=ADc_l-bpk8W4E-qsVlOvbGJcDwpn60DczFdcvPnuv8WQohHLTaf9fS4tJ71bi2aHS-Pmeg2QNsLCUqzZKqmjKDQ4UhxYzdKnIhH1z86lwDU-SKXvzeQlJxC4tZRhV7_OTqnT4dvg6U3a6jl7Q8oOkQtlAlc1GrPbY5EnP0FzOioVX82JKSGylp_wR0wdYi0fgc7JiCwwoU3M7tjUjketUPrCvAXz_I8dnWvQFaVlZVFc6g0KQUOlUMs&q=imgen&ved=2ahUKEwjzy_mWue6SAxUDTTABHcP-AGEQtKgLegQIEBAB&biw=1707&bih=898&dpr=1.5#sv=CAMSVhoyKhBlLU5INVRFRUExbWg2OFJNMg5OSDVURUVBMW1oNjhSTToOV1k1SnNNMkdIaWZDbk0gBCocCgZtb3NhaWMSEGUtTkg1VEVFQTFtaDY4Uk0YADABGAcg2Z_DjgwwAkoIEAIYAiACKAI",
       "desc": "HELOOO"
+    },
+    {
+      "id": "330a",
+      "nombre": "xs",
+      "imagen": "https://www.google.com/search?sa=X&sca_esv=f38932f2222aa1fa&udm=2&fbs=ADc_l-bpk8W4E-qsVlOvbGJcDwpn60DczFdcvPnuv8WQohHLTaf9fS4tJ71bi2aHS-Pmeg2QNsLCUqzZKqmjKDQ4UhxYzdKnIhH1z86lwDU-SKXvzeQlJxC4tZRhV7_OTqnT4dvg6U3a6jl7Q8oOkQtlAlc1GrPbY5EnP0FzOioVX82JKSGylp_wR0wdYi0fgc7JiCwwoU3M7tjUjketUPrCvAXz_I8dnWvQFaVlZVFc6g0KQUOlUMs&q=imgen&ved=2ahUKEwjzy_mWue6SAxUDTTABHcP-AGEQtKgLegQIEBAB&biw=1707&bih=898&dpr=1.5#sv=CAMSVhoyKhBlLU5INVRFRUExbWg2OFJNMg5OSDVURUVBMW1oNjhSTToOV1k1SnNNMkdIaWZDbk0gBCocCgZtb3NhaWMSEGUtTkg1VEVFQTFtaDY4Uk0YADABGAcg2Z_DjgwwAkoIEAIYAiACKAI",
+      "desc": "dsd"
+    },
+    {
+      "id": "d947",
+      "nombre": "One",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTmEAzJUYLGYwgiTzDZyoBDxUJNnzlY04AzA&s",
+      "desc": "One"
+    },
+    {
+      "id": "6337",
+      "nombre": "Tanjiro ",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTmEAzJUYLGYwgiTzDZyoBDxUJNnzlY04AzA&s",
+      "desc": "Demon"
+    },
+    {
+      "id": "2b21",
+      "nombre": "Tomioka",
+      "imagen": "https://media.gq.com.mx/photos/68b0be7d8c4b9e3a48de218d/4:3/w_2248,h_1686,c_limit/Demon_Slayer%20(1).jpg",
+      "desc": "Demon Slayer"
     }
   ]
 }

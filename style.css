@@ -4,7 +4,10 @@ body {
   padding: 20px;
 }
 
-h1 { text-align: center; color: #e65c00; }
+h1 {
+  text-align: center;
+  color: #e65c00;
+}
 
 #lista {
   display: grid;
@@ -17,10 +20,13 @@ h1 { text-align: center; color: #e65c00; }
   border-radius: 10px;
   padding: 15px;
   text-align: center;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
-#lista img { width: 100%; border-radius: 8px; }
+#lista img {
+  width: 100%;
+  border-radius: 8px;
+}
 
 #vistaCrear {
   display: none;
@@ -31,4 +37,10 @@ h1 { text-align: center; color: #e65c00; }
   border-radius: 10px;
 }
 
-input { display: block; width: 100%; margin: 8px 0; padding: 8px; box-sizing: border-box; }
+input {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 8px;
+  box-sizing: border-box;
+}
